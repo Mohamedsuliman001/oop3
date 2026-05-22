@@ -1,0 +1,11 @@
+{
+  "name": "C++ OOP Learning Platform",
+  "description": "An intelligent, gamified learning platform for mastering C++ Object-Oriented Programming (OOP) with interactive lessons, challenges, and Gemini AI assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

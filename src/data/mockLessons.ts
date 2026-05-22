@@ -1,0 +1,73 @@
+export const mockLessons = [
+  {
+    id: "l1",
+    level: 1,
+    levelName: "أساسيات البرمجة الكائنية",
+    title: "مقدمة في البرمجة الكائنية",
+    description:
+      "تعرف على المفاهيم الأساسية التي تميز البرمجة الكائنية عن البرمجية الإجرائية.",
+    difficulty: "سهل",
+    estimatedTime: "١٥ دقيقة",
+    points: 10,
+    content:
+      "البرمجة الكائنية (OOP) هي نمط برمجي يعتمد على الكائنات (Objects) التي تحتوي على بيانات (Attributes) ودوال (Methods).",
+  },
+  {
+    id: "l2",
+    level: 1,
+    levelName: "أساسيات البرمجة الكائنية",
+    title: "الفرق بين البرمجة الإجرائية والبرمجة الكائنية",
+    description: "مقارنة شاملة بين طرق كتابة الكود القديمة والحديثة.",
+    difficulty: "سهل",
+    estimatedTime: "١٠ دقائق",
+    points: 10,
+    content:
+      "في البرمجة الإجرائية نركز على تسلسل تنفيذ الأوامر، بينما في الكائنية نركز على الكائنات وتفاعلها.",
+  },
+  {
+    id: "l3",
+    level: 1,
+    levelName: "أساسيات البرمجة الكائنية",
+    title: "مفهوم Class ولاحقا Object",
+    description:
+      "شرح مفصل لكيفية بناء الفئات والكائنات الأساسية في سي بلس بلس.",
+    difficulty: "متوسط",
+    estimatedTime: "٢٠ دقيقة",
+    points: 10,
+    content:
+      "الـ Class هو القالب أو المخطط، بينما الـ Object هو نسخة حقيقية مبنية من ذلك القالب.",
+  },
+  {
+    id: "l4",
+    level: 2,
+    levelName: "التغليف Encapsulation",
+    title: "الخصائص والدوال داخل Class",
+    description: "كيفية تضمين البيانات والأفعال المعالجة لها في مكان واحد.",
+    difficulty: "سهل",
+    estimatedTime: "١٥ دقيقة",
+    points: 10,
+    content: "",
+  },
+  {
+    id: "l5",
+    level: 2,
+    levelName: "التغليف Encapsulation",
+    title: "Access Modifiers",
+    description: "محددات الوصول في Class لحماية المتغيرات وتأمين البيانات.",
+    difficulty: "متوسط",
+    estimatedTime: "٢٠ دقيقة",
+    points: 10,
+    content: "",
+  },
+  {
+    id: "l6",
+    level: 3,
+    levelName: "الباني Constructor",
+    title: "Constructor without parameters",
+    description: "الباني الافتراضي الذي يستخدم لتهيئة الكائن.",
+    difficulty: "متوسط",
+    estimatedTime: "٢٠ دقيقة",
+    points: 10,
+    content: "",
+  },
+];
